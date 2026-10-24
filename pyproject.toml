@@ -1,0 +1,11 @@
+[project]
+name = "porton-cam"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python>=5.0.0.93",
+    "supervision>=0.29.1",
+    "ultralytics>=8.4.95",
+]
